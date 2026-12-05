@@ -24,7 +24,7 @@ limits. It is not a legal opinion or a guarantee of runtime equivalence.
 | Security | Bounded static review | AST and text checks; no network imports, dynamic execution or `shell=True` in project helpers |
 | Plugin identity | Implemented and checked | Unmodified RGBA PNG master; Lanczos 512px logo and 128px composer icon; 48px visual review on light/dark backgrounds |
 | Official manifest schema | Checked | Agent Plugins 1.0.0 schema plus OpenAI listing and image rules; see TEST-RESULTS.md |
-| Cross-platform CI | PASS | Ubuntu, macOS and Windows; 149 tests per job, no skips; [observed audit-correction run 40586645864](https://github.com/Marbin891/filemaker-pro-agent-skills/actions/runs/40586645864). [Current workflow runs](https://github.com/Marbin891/filemaker-pro-agent-skills/actions/workflows/validate.yml) |
+| Cross-platform CI | PASS | Ubuntu, macOS and Windows; all three jobs passed in the [v2.0.0 tag run](https://github.com/Marbin891/filemaker-pro-agent-skills/actions/runs/40595458285). [Current workflow runs](https://github.com/Marbin891/filemaker-pro-agent-skills/actions/workflows/validate.yml) |
 
 ## Not executed here
 
@@ -39,9 +39,10 @@ limits. It is not a legal opinion or a guarantee of runtime equivalence.
 
 ## Repository distribution
 
-The initial commit and subsequent validation fixes are stored in the private
-repository https://github.com/Marbin891/filemaker-pro-agent-skills. GitHub
-reports `PRIVATE`. No release, tag or OpenAI directory publication was created.
+The repository is public. The [v2.0.0 GitHub release](https://github.com/Marbin891/filemaker-pro-agent-skills/releases/tag/v2.0.0)
+was published on 2026-10-27 and includes the complete plugin, five individual
+skill ZIPs, a manifest, and SHA-256 checksums. This release does not establish
+OpenAI directory publication or live host and FileMaker engine validation.
 
 ## Known limitations
 
