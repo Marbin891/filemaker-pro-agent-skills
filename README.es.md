@@ -25,7 +25,7 @@
 ### ChatGPT
 
 - **Plugin:** si FileMaker Pro Agent Skills aparece en el directorio de plugins de tu espacio de trabajo, selecciona **Instalar**. La disponibilidad depende del plan y de la configuración del espacio de trabajo.
-- **Skills individuales:** descarga un ZIP desde [`dist/skills/`](dist/skills/) y súbelo desde la sección Skills de tu espacio de trabajo, si está habilitada. Sube **un ZIP por skill**; `dist/plugin.zip` no es una skill individual.
+- **Skills individuales:** descarga el ZIP de la skill desde [GitHub Releases (v2.0.0)](https://github.com/Marbin891/filemaker-pro-agent-skills/releases/tag/v2.0.0) y súbelo desde la sección Skills de tu espacio de trabajo, si está habilitada. Sube **un ZIP por skill**; `dist/plugin.zip` no es una skill individual.
 
 ### Codex
 
